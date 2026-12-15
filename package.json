@@ -1,0 +1,23 @@
+{
+  "name": "distributed-workflow-saga-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-Tenant Distributed Workflow and Saga Orchestration Engine",
+  "main": "index.js",
+  "workspaces": [
+    "packages/shared",
+    "packages/workflow-api",
+    "packages/workflow-engine",
+    "packages/workflow-ui",
+    "admin-dashboard"
+  ],
+  "scripts": {
+    "test": "echo \"Tests not configured yet\"",
+    "dev": "npm run dev --workspace=packages/workflow-api"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongodb": "^7.10.0"
+  }
+}
